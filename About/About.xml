@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FairNobleQuests</packageId>
+  <name>Fair Noble Quests</name>
+  <author>Dibolic</author>
+  <description>Quests asked by a noble are shared fairly between all the factions that have royal titles.
+
+In vanilla, such a quest picks its asker among all the nobles of the world, so the faction with the most nobles gets nearly all of them. With Vanilla Factions Expanded - Empire, whose hierarchy creates over a hundred nobles, the other factions with titles are almost never chosen and their honor is very slow to earn.
+
+This mod draws the faction first, then a noble of that faction. The number of quests does not change, only who asks for them. Hostile factions remain rarer, as in vanilla.
+
+Not affected: quests asked by faction leaders, and quests written for one given faction.
+
+No Defs are changed and nothing is added to saves. Safe to add or remove at any time.</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld.Royalty</li>
+  </loadAfter>
+</ModMetaData>
