@@ -1,0 +1,30 @@
+Les quêtes demandées par des nobles sont réparties équitablement entre toutes les factions qui ont des titres royaux.
+
+Dans le jeu de base, quand une quête doit être demandée par un noble, il est le plus souvent choisi parmi tous les nobles du monde. La faction qui en a le plus reçoit presque toutes ces quêtes, et l'honneur qu'elles rapportent. Avec Vanilla Factions Expanded - Empire, qui maintient plus de cent nobles de l'Empire dans le monde, les autres factions à titres ne sont presque jamais choisies et leurs titres sont très longs à obtenir.
+
+Ce mod choisit d'abord la faction, puis un noble de cette faction. Si vos factions à titres ne vous sont pas hostiles, chacune reçoit une part similaire.
+
+- Vous ne recevez pas plus de quêtes : seul le demandeur change.
+- Les factions hostiles restent plus rares, comme dans le jeu de base.
+- Quand une faction n'a pas de type de personnage pour un grade, c'est l'un de ses propres soldats ou membres qui le porte, et non un type de personnage pris au hasard dans n'importe quel mod.
+- Ne sont pas concernées : les quêtes demandées par les chefs de faction et celles écrites pour une faction précise.
+
+Exemple avec 56 quêtes d'hospitalité générées dans une partie de test : 45 proposaient de l'honneur, de la part de l'Empire (14), de Dead Man's Switch (12), de Protocol Anomaly: Syndicate (11) et d'Ascension Megacorp (8).
+
+[h2]Prérequis[/h2]
+[list]
+[*]Le DLC Royalty et [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url].
+[*]Au moins un mod qui ajoute une faction avec des titres royaux. Avec l'Empire seul, il n'y a rien à répartir.
+[/list]
+
+[h2]Compatibilité[/h2]
+Aucun Def n'est modifié et rien n'est ajouté aux sauvegardes.
+Peut être ajouté ou retiré à tout moment. Les quêtes déjà reçues ne changent pas.
+Aucun nouveau texte : compatible avec toutes les langues.
+
+[h2]Auteurs[/h2]
+
+Claude AI pour l’analyse de code et la génération de structures de code
+Dibolic pour le code
+
+[url=https://creativecommons.org/licenses/by-nc-nd/4.0/](CC BY-NC-ND 4.0) [/url]

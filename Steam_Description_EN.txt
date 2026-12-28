@@ -1,0 +1,30 @@
+Quests asked by nobles are shared fairly between all the factions that have royal titles.
+
+In the base game, when a quest needs a noble to ask for it, that noble is mostly picked among all the nobles of the world. The faction with the most nobles gets nearly all these quests, and the honor they give. With Vanilla Factions Expanded - Empire, which keeps over a hundred Empire nobles in the world, the other factions with titles are almost never chosen and their titles are very slow to earn.
+
+This mod picks the faction first, then a noble of that faction. If your factions with titles are not hostile to you, each gets a similar share.
+
+- You do not get more quests: only who asks for them changes.
+- Hostile factions still ask less often, as in the base game.
+- When a faction has no character type for a rank, one of its own soldiers or members gets it, instead of a random character type from any mod.
+- Not affected: quests asked by faction leaders, and quests written for one given faction.
+
+Example with 56 "hospitality" quests generated in a test game: 45 offered honor, from the Empire (14), Dead Man's Switch (12), Protocol Anomaly: Syndicate (11) and Ascension Megacorp (8).
+
+[h2]Requirements[/h2]
+[list]
+[*]The Royalty DLC and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url].
+[*]At least one mod that adds a faction with royal titles. With the Empire alone, there is nothing to share.
+[/list]
+
+[h2]Compatibility[/h2]
+No Defs are changed and nothing is added to saves.
+Safe to add or remove at any time. Quests already received do not change.
+No new text, so it supports all languages.
+
+[h2]Authors[/h2]
+
+Claude AI for code analysis and scaffolding generation
+Dibolic for code
+
+[url=https://creativecommons.org/licenses/by-nc-nd/4.0/](CC BY-NC-ND 4.0) [/url]
